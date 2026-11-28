@@ -1,0 +1,8 @@
+{
+  "name": "Remix Mô phỏng 3D Hiện tượng Mưa acid — KHTN 8",
+  "description": "Mô phỏng Khoa học Tự nhiên 3D tương tác minh họa nguyên nhân, quá trình hình thành và tác hại của hiện tượng mưa acid đối với rừng cây, công trình đá, kim loại và nguồn nước.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
